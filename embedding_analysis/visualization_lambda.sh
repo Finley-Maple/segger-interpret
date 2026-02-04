@@ -1,0 +1,26 @@
+# # CRC transcript level interactive
+cd embedding_analysis && python post_embedding_visualization.py --dataset CRC --model_type seq --use_existing_metadata --spatial_region 3600 3800 2500 2700 --create_interactive_plots --segger_model_path /dkfz/cluster/gpu/data/OE0606/fengyun/segger_model/segger_CRC_seq/lightning_logs/y3zppbpb/checkpoints/ --output_prefix seq_large_minor_base_model # seq_large_minor_base_model
+
+# cd embedding_analysis && python post_embedding_visualization.py --dataset CRC --model_type seq --align_loss --use_existing_metadata --spatial_region 3600 3800 2500 2700 --create_interactive_plots --segger_model_path /dkfz/cluster/gpu/data/OE0606/fengyun/segger_model_align/segger_CRC_seq/lightning_logs/align_01_type_2/checkpoints/epoch=499-step=402000.ckpt --output_prefix seq_large_minor_aligned_0.1_model # seq_large_minor_aligned_0.1_model
+
+# cd embedding_analysis && python post_embedding_visualization.py --dataset CRC --model_type seq --align_loss --use_existing_metadata --spatial_region 3600 3800 2500 2700 --create_interactive_plots --segger_model_path /dkfz/cluster/gpu/data/OE0606/fengyun/segger_model_align/segger_CRC_seq/lightning_logs/align_03_type_2/checkpoints/epoch=499-step=402000.ckpt --output_prefix seq_large_minor_aligned_0.3_model # seq_large_minor_aligned_0.3_model
+
+# cd embedding_analysis && python post_embedding_visualization.py --dataset CRC --model_type seq --align_loss --use_existing_metadata --spatial_region 3600 3800 2500 2700 --create_interactive_plots --segger_model_path /dkfz/cluster/gpu/data/OE0606/fengyun/segger_model_align/segger_CRC_seq/lightning_logs/align_05_type_2/checkpoints/epoch=499-step=402000.ckpt --output_prefix seq_large_minor_aligned_0.5_model # seq_large_minor_aligned_0.5_model
+
+# cd embedding_analysis && python post_embedding_visualization.py --dataset CRC --model_type seq --align_loss --use_existing_metadata --spatial_region 3600 3800 2500 2700 --create_interactive_plots --segger_model_path /dkfz/cluster/gpu/data/OE0606/fengyun/segger_model_align/segger_CRC_seq/lightning_logs/align_07_type_2/checkpoints/epoch=499-step=402000.ckpt --output_prefix seq_large_minor_aligned_0.7_model # seq_large_minor_aligned_0.7_model
+
+# cd embedding_analysis && python post_embedding_visualization.py --dataset CRC --model_type seq --align_loss --use_existing_metadata --spatial_region 3600 3800 2500 2700 --create_interactive_plots --segger_model_path /dkfz/cluster/gpu/data/OE0606/fengyun/segger_model_align/segger_CRC_seq/lightning_logs/align_09_type_2/checkpoints/epoch=499-step=402000.ckpt --output_prefix seq_large_minor_aligned_0.9_model # seq_large_minor_aligned_0.9_model
+
+# CRC gene level static
+cd embedding_analysis && python post_embedding_visualization.py --dataset CRC --model_type seq --use_existing_metadata --all_regions --create_gene_level_plot --segger_model_path /dkfz/cluster/gpu/data/OE0606/fengyun/segger_model/segger_CRC_seq/lightning_logs/y3zppbpb/checkpoints/ --output_prefix seq_large_minor_base_model # seq_large_minor_base_model
+
+
+# cd embedding_analysis && python post_embedding_visualization.py --dataset CRC --model_type seq --align_loss --use_existing_metadata --all_regions --create_gene_level_plot --segger_model_path /dkfz/cluster/gpu/data/OE0606/fengyun/segger_model_align/segger_CRC_seq/lightning_logs/align_01_type_2/checkpoints/epoch=499-step=402000.ckpt --output_prefix seq_large_minor_aligned_0.1_model # seq_large_minor_aligned_0.1_model
+
+# cd embedding_analysis && python post_embedding_visualization.py --dataset CRC --model_type seq --align_loss --use_existing_metadata --all_regions --create_gene_level_plot --segger_model_path /dkfz/cluster/gpu/data/OE0606/fengyun/segger_model_align/segger_CRC_seq/lightning_logs/align_03_type_2/checkpoints/epoch=499-step=402000.ckpt --output_prefix seq_large_minor_aligned_0.3_model # seq_large_minor_aligned_0.3_model
+
+# cd embedding_analysis && python post_embedding_visualization.py --dataset CRC --model_type seq --align_loss --use_existing_metadata --all_regions --create_gene_level_plot --segger_model_path /dkfz/cluster/gpu/data/OE0606/fengyun/segger_model_align/segger_CRC_seq/lightning_logs/align_05_type_2/checkpoints/epoch=499-step=402000.ckpt --output_prefix seq_large_minor_aligned_0.5_model # seq_large_minor_aligned_0.5_model
+
+# cd embedding_analysis && python post_embedding_visualization.py --dataset CRC --model_type seq --align_loss --use_existing_metadata --all_regions --create_gene_level_plot --segger_model_path /dkfz/cluster/gpu/data/OE0606/fengyun/segger_model_align/segger_CRC_seq/lightning_logs/align_07_type_2/checkpoints/epoch=499-step=402000.ckpt --output_prefix seq_large_minor_aligned_0.7_model # seq_large_minor_aligned_0.7_model
+
+# cd embedding_analysis && python post_embedding_visualization.py --dataset CRC --model_type seq --align_loss --use_existing_metadata --all_regions --create_gene_level_plot --segger_model_path /dkfz/cluster/gpu/data/OE0606/fengyun/segger_model_align/segger_CRC_seq/lightning_logs/align_09_type_2/checkpoints/epoch=499-step=402000.ckpt --output_prefix seq_large_minor_aligned_0.9_model # seq_large_minor_aligned_0.9_model
